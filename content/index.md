@@ -1,6 +1,6 @@
 ---
 title: 루르
-description: 보안 공부하다 배운 거 적어두는 곳
+description: 보안 공부 중
 ---
 
 루르
