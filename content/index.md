@@ -1,5 +1,5 @@
 ---
-title: 데구르르
+title: 루르
 description: 보안 공부하다 배운 거 적어두는 곳
 ---
 
