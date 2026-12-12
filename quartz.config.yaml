@@ -1,12 +1,12 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: 데구르르
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
     provider: plausible
-  locale: en-US
+  locale: ko-KR
   baseUrl: ruh-r.github.io
   ignorePatterns:
     - private
@@ -16,30 +16,30 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
+      header: JetBrains Mono
+      body: Noto Sans KR
+      code: JetBrains Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#0b0b0d"
+        lightgray: "#2a2a2e"
+        gray: "#8b8b93"
+        darkgray: "#d6d6dc"
+        dark: "#f4f4f6"
+        secondary: "#ff4fa3"
+        tertiary: "#ff8cc6"
+        highlight: rgba(255, 79, 163, 0.12)
+        textHighlight: "#ff4fa355"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#0b0b0d"
+        lightgray: "#2a2a2e"
+        gray: "#8b8b93"
+        darkgray: "#d6d6dc"
+        dark: "#f4f4f6"
+        secondary: "#ff4fa3"
+        tertiary: "#ff8cc6"
+        highlight: rgba(255, 79, 163, 0.12)
+        textHighlight: "#ff4fa355"
   links:
     markdownLinkResolution: shortest
   contentIndex:
@@ -59,7 +59,7 @@ plugins:
     enabled: true
     options:
       theme:
-        light: github-light
+        light: github-dark
         dark: github-dark
       keepBackground: false
     order: 20
@@ -107,7 +107,7 @@ plugins:
     enabled: false
     order: 92
   - source: "@quartz-themes/core"
-    enabled: true
+    enabled: false
     options:
       theme: default
       mode: both
@@ -226,8 +226,7 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        GitHub: https://github.com/ruh-r
     layout:
       position: footer
       priority: 50

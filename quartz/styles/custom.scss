@@ -1,3 +1,109 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+:root,
+:root[saved-theme="light"],
+:root[saved-theme="dark"] {
+  --light: #0b0b0d !important;
+  --lightgray: #2a2a2e !important;
+  --gray: #8b8b93 !important;
+  --darkgray: #d6d6dc !important;
+  --dark: #f4f4f6 !important;
+  --secondary: #ff4fa3 !important;
+  --tertiary: #ff8cc6 !important;
+  --highlight: rgba(255, 79, 163, 0.12) !important;
+  --textHighlight: #ff4fa355 !important;
+  --headerFont: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace !important;
+  --codeFont: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace !important;
+}
+
+body {
+  background:
+    radial-gradient(ellipse 60% 40% at 50% -10%, rgba(255, 79, 163, 0.16), transparent 70%),
+    var(--light);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: rgba(255, 79, 163, 0.35);
+}
+
+a {
+  transition: color 0.2s, text-shadow 0.2s;
+}
+
+a:hover {
+  text-shadow: 0 0 10px rgba(255, 79, 163, 0.6);
+}
+
+.page-title a {
+  color: var(--secondary);
+  text-shadow: 0 0 14px rgba(255, 79, 163, 0.5);
+}
+
+.article-title {
+  background: linear-gradient(90deg, #ff4fa3, #ffc2e2);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: -0.02em;
+}
+
+article h2::before {
+  content: "## ";
+  color: var(--secondary);
+  opacity: 0.7;
+}
+
+:not(pre) > code {
+  color: var(--secondary);
+  background: rgba(255, 79, 163, 0.08);
+}
+
+pre {
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+}
+
+.search .search-button,
+.graph-outer {
+  border-radius: 12px;
+  border: 1px solid var(--lightgray);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search .search-button:hover,
+.graph-outer:hover {
+  border-color: var(--secondary);
+  box-shadow: 0 0 24px rgba(255, 79, 163, 0.18);
+}
+
+@font-face {
+  font-family: "Pretendard Variable";
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2/PretendardVariable.woff2") format("woff2-variations");
+}
+
+:root,
+:root[saved-theme="light"],
+:root[saved-theme="dark"] {
+  --bodyFont: "Pretendard Variable", "Noto Sans KR", sans-serif !important;
+  --headerFont: "JetBrains Mono", "Pretendard Variable", ui-monospace, "SF Mono", Menlo, monospace !important;
+}
+
+@font-face {
+  font-family: "Pretendard Variable";
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2/PretendardVariable.woff2") format("woff2-variations");
+}
+
+:root,
+:root[saved-theme="light"],
+:root[saved-theme="dark"] {
+  --bodyFont: "Pretendard Variable", "Noto Sans KR", sans-serif !important;  --headerFont: "JetBrains Mono", "Pretendard Variable", ui-monospace, "SF Mono", Menlo, monospace !important;
+}
